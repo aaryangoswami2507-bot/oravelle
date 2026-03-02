@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ORAVELLE — Whispered Luxury. Captured in Scent. Discover our signature collection of premium fragrances crafted with the finest ingredients.">
+    <title>ORAVELLE — Luxury Fragrance House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-line"></div>
+            <span class="loader-text">O R A V E L L E</span>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">O R A V E L L E</a>
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#collection" class="nav-link">Collection</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#notes" class="nav-link">Notes</a></li>
+                <li><a href="#testimonials" class="nav-link">Voices</a></li>
+                <li><a href="#newsletter" class="nav-link">Connect</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-parallax" style="background-image: url('images/hero-bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <p class="hero-pretext">— Est. MMXXIV —</p>
+            <h1 class="hero-title">
+                <span class="title-line">Whispered Luxury.</span>
+                <span class="title-line">Captured in Scent.</span>
+            </h1>
+            <p class="hero-subtitle">A fragrance that lingers like a memory.</p>
+            <a href="#collection" class="btn btn-primary" id="hero-cta">Discover the Essence</a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Signature Collection -->
+    <section id="collection" class="section collection">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">— The Collection —</span>
+                <h2 class="section-title">Signature Fragrances</h2>
+                <p class="section-subtitle">Each scent, a whispered story of elegance and desire.</p>
+            </div>
+            <div class="perfume-grid">
+                <div class="perfume-card reveal">
+                    <div class="perfume-image-wrap">
+                        <img src="images/perfume-noir.png" alt="Noir Absolu perfume bottle" class="perfume-image" loading="lazy">
+                    </div>
+                    <div class="perfume-info">
+                        <h3 class="perfume-name">Noir Absolu</h3>
+                        <p class="perfume-desc">A velvet darkness woven with amber, oud, and midnight jasmine — for those who own the night.</p>
+                        <span class="perfume-price">$285</span>
+                    </div>
+                </div>
+                <div class="perfume-card reveal">
+                    <div class="perfume-image-wrap">
+                        <img src="images/perfume-rose.png" alt="Rose Éternelle perfume bottle" class="perfume-image" loading="lazy">
+                    </div>
+                    <div class="perfume-info">
+                        <h3 class="perfume-name">Rose Éternelle</h3>
+                        <p class="perfume-desc">Petals of Damascena rose kissed by morning dew, resting on a bed of powdered musk and sandalwood.</p>
+                        <span class="perfume-price">$245</span>
+                    </div>
+                </div>
+                <div class="perfume-card reveal">
+                    <div class="perfume-image-wrap">
+                        <img src="images/perfume-vert.png" alt="Vert Mystique perfume bottle" class="perfume-image" loading="lazy">
+                    </div>
+                    <div class="perfume-info">
+                        <h3 class="perfume-name">Vert Mystique</h3>
+                        <p class="perfume-desc">An emerald reverie of fig leaf, vetiver, and wild bergamot — nature refined into art.</p>
+                        <span class="perfume-price">$265</span>
+                    </div>
+                </div>
+                <div class="perfume-card reveal">
+                    <div class="perfume-image-wrap">
+                        <img src="images/perfume-nuit.png" alt="Nuit Céleste perfume bottle" class="perfume-image" loading="lazy">
+                    </div>
+                    <div class="perfume-info">
+                        <h3 class="perfume-name">Nuit Céleste</h3>
+                        <p class="perfume-desc">Celestial iris and blue lotus drifting through cool incense — the perfume of quiet constellations.</p>
+                        <span class="perfume-price">$295</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About ORAVELLE -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-col reveal">
+                    <div class="about-image-wrap">
+                        <img src="images/hero-bg.png" alt="ORAVELLE brand story" class="about-image" loading="lazy">
+                    </div>
+                </div>
+                <div class="about-text-col reveal">
+                    <span class="section-tag">— Our Story —</span>
+                    <h2 class="section-title">The Art of<br>Being Unforgettable</h2>
+                    <div class="about-divider"></div>
+                    <p class="about-paragraph">
+                        ORAVELLE was born from a singular belief: that fragrance is the most intimate form of self-expression. 
+                        Each creation is a conversation between rare ingredients and the artisan's intuition — a dialogue 
+                        that unfolds on the skin, lingering long after the moment has passed.
+                    </p>
+                    <p class="about-paragraph">
+                        Our master perfumers travel the world to source the rarest essences — from Grasse jasmine to 
+                        Indian sandalwood, from Somali frankincense to Tahitian vanilla. Every note is chosen not 
+                        merely for its beauty, but for the emotion it awakens.
+                    </p>
+                    <p class="about-paragraph about-signature">
+                        Fragrance is memory. Memory is identity. ORAVELLE is both.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notes & Ingredients -->
+    <section id="notes" class="section notes">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">— The Composition —</span>
+                <h2 class="section-title">Notes & Ingredients</h2>
+                <p class="section-subtitle">The architecture of an unforgettable scent.</p>
+            </div>
+            <div class="notes-grid">
+                <div class="note-card reveal">
+                    <div class="note-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="12" r="8" stroke="currentColor" stroke-width="1"/>
+                            <path d="M24 20 L24 40" stroke="currentColor" stroke-width="1"/>
+                            <path d="M18 30 Q24 26 30 30" stroke="currentColor" stroke-width="1" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="note-title">Top Notes</h3>
+                    <div class="note-divider"></div>
+                    <ul class="note-list">
+                        <li>Italian Bergamot</li>
+                        <li>Pink Pepper</li>
+                        <li>Wild Freesia</li>
+                        <li>Saffron Threads</li>
+                    </ul>
+                    <p class="note-desc">The first breath — sparkling, luminous, and delicately provocative.</p>
+                </div>
+                <div class="note-card reveal">
+                    <div class="note-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 8 C24 8 12 18 12 28 C12 34.627 17.373 40 24 40 C30.627 40 36 34.627 36 28 C36 18 24 8 24 8Z" stroke="currentColor" stroke-width="1" fill="none"/>
+                            <path d="M24 20 C24 20 18 26 18 30 C18 33.314 20.686 36 24 36 C27.314 36 30 33.314 30 30 C30 26 24 20 24 20Z" stroke="currentColor" stroke-width="1" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="note-title">Heart Notes</h3>
+                    <div class="note-divider"></div>
+                    <ul class="note-list">
+                        <li>Damascena Rose</li>
+                        <li>Night-Blooming Jasmine</li>
+                        <li>Iris Pallida</li>
+                        <li>Osmanthus</li>
+                    </ul>
+                    <p class="note-desc">The soul of the scent — rich, floral, and deeply intoxicating.</p>
+                </div>
+                <div class="note-card reveal">
+                    <div class="note-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="14" y="14" width="20" height="24" rx="2" stroke="currentColor" stroke-width="1" fill="none"/>
+                            <path d="M14 22 L34 22" stroke="currentColor" stroke-width="1"/>
+                            <path d="M20 8 L20 14" stroke="currentColor" stroke-width="1"/>
+                            <path d="M28 8 L28 14" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="24" cy="31" r="4" stroke="currentColor" stroke-width="1" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="note-title">Base Notes</h3>
+                    <div class="note-divider"></div>
+                    <ul class="note-list">
+                        <li>Mysore Sandalwood</li>
+                        <li>Aged Oud</li>
+                        <li>Tahitian Vanilla</li>
+                        <li>White Amber</li>
+                    </ul>
+                    <p class="note-desc">The lasting signature — warm, enveloping, and unforgettable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">— Voices —</span>
+                <h2 class="section-title">What They Whisper</h2>
+            </div>
+            <div class="testimonial-carousel reveal">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">ORAVELLE doesn't just make perfume — they bottle the feeling of being unforgettable. Noir Absolu is my second skin.</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Isabelle Laurent</span>
+                            <span class="author-title">Paris</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Rose Éternelle is poetry in a bottle. I've never received so many compliments — or felt so quietly powerful wearing a fragrance.</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Amara Chen</span>
+                            <span class="author-title">New York</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">There are perfumes you wear and perfumes that become you. Nuit Céleste is the latter. Exquisitely crafted, hauntingly beautiful.</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Sebastian Voss</span>
+                            <span class="author-title">Milan</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Vert Mystique smells like walking through a secret garden at twilight. Natural, refined, and completely spellbinding.</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Elena Mirova</span>
+                            <span class="author-title">London</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="carousel-btn" id="prev-btn" aria-label="Previous testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="carousel-dots" id="carousel-dots"></div>
+                    <button class="carousel-btn" id="next-btn" aria-label="Next testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="section newsletter">
+        <div class="container">
+            <div class="newsletter-content reveal">
+                <span class="section-tag">— Be Part of the Story —</span>
+                <h2 class="newsletter-title">Enter the World<br>of ORAVELLE</h2>
+                <p class="newsletter-subtitle">Receive exclusive previews, invitations, and early access to limited editions.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" id="newsletter-email" class="form-input" placeholder="Your email address" required autocomplete="email">
+                        <button type="submit" class="btn btn-glow" id="newsletter-submit">Subscribe</button>
+                    </div>
+                    <p class="form-note">We respect your privacy. Unsubscribe anytime.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">O R A V E L L E</a>
+                    <p class="footer-tagline">Whispered Luxury.<br>Captured in Scent.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#notes">Ingredients</a></li>
+                        <li><a href="#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Information</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="footer-heading">Follow</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l11.733 16h4.267l-11.733-16z"/><path d="M4 20l6.768-6.768M20 4l-6.768 6.768"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Pinterest">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 21 12 13"/><path d="M8.5 14.5C8.5 14.5 7 12 8 9.5C9 7 12.5 6 14 7.5C15.5 9 14.5 12 12 13C10.5 13.6 8 13.5 8.5 14.5Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <p class="footer-copy">&copy; 2024 ORAVELLE. All rights reserved. Crafted with devotion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
